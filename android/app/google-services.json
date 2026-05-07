@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "472648774498",
+    "project_id": "proveedores-bdadc",
+    "storage_bucket": "proveedores-bdadc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:472648774498:android:2b3806e5e953c2374ef23b",
+        "android_client_info": {
+          "package_name": "com.example.proveedores"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUkeCO9Mhxg7SnMdyWQbGf4P_zSSh7LnQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
